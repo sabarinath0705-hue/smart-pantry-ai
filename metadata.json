@@ -1,0 +1,6 @@
+{
+  "name": "SmartFridge & Pantry",
+  "description": "AI-powered digital pantry and recipe generator to reduce food waste by tracking expiration and scanning receipts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
