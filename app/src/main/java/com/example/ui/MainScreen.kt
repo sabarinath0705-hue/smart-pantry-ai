@@ -8,6 +8,7 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.result.launch
 import androidx.compose.animation.*
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -232,8 +233,8 @@ fun MainScreen(
 }
 
 // Small Int extension to calculate badge size elegantly
-private fun Int.getBadgeSizeByItemCount(items: List<PantryItem>): Double {
-    return if (items.isEmpty()) 0.0 else 24.0
+private fun Int.getBadgeSizeByItemCount(items: List<PantryItem>): androidx.compose.ui.unit.Dp {
+    return if (items.isEmpty()) 0.dp else 24.dp
 }
 
 @Composable
